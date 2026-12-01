@@ -141,6 +141,7 @@
 <tr><td>Purchases</td><td>Meta user ID, product bought, purchase ID and time. We never see card or payment details</td><td>Meta</td><td>When you buy</td></tr>
 <tr><td>Discord link</td><td>Discord user ID and username, and your Discord roles in our server (to give role rewards)</td><td>Discord, you</td><td>Only if you link</td></tr>
 <tr><td>Spectator accounts</td><td>Discord user ID and username, verification codes (stored hashed), spectator sessions and the rooms watched</td><td>Discord, the Spectator app</td><td>Only if you use VOLT Spectator</td></tr>
+<tr><td>Spectator's Meta ID and username</td><td>The Meta user ID and Meta (Horizon) username of the person using VOLT Spectator, with a one-time proof that our server checks with Meta</td><td>Meta Platform SDK, checked by our server</td><td>While you use VOLT Spectator</td></tr>
 <tr><td>Safety records</td><td>Player reports (reporter, reported player, reason, room, time, game version and headset model), warnings, mutes, kicks, bans, cheating incidents, staff notes</td><td>Players, staff, the game</td><td>If they happen</td></tr>
 <tr><td>Support</td><td>Messages and transcripts of tickets and appeals in our Discord, and emails you send us</td><td>You</td><td>If you contact us</td></tr>
 <tr><td>Staff audit log</td><td>Actions taken by staff, with their Discord ID and IP address</td><td>Our server</td><td>Staff only</td></tr>
@@ -177,6 +178,7 @@
 <ul>
 <li>Spectators can see and hear everything in a room they watch, but they can't talk, play or affect the game, and they can never be the room's host.</li>
 <li>Players can see a spectator camera in the room and a "watching" count on the leaderboard, so you always know when you're being watched. At most three spectators can watch one room.</li>
+<li>When you sign in to VOLT Spectator, the app gets your Meta user ID and Meta (Horizon) username from Meta's Platform SDK, with a one-time proof that our server checks with Meta. We use them only to show your Meta username on the name screen of your spectator camera, which players in the room can see, and to tie the camera's pass to your VOLT account. They are kept with your VOLT account and deleted with it.</li>
 <li>To let spectators find rooms, our server keeps the room each player is currently in. It is replaced when you move and not kept as a history.</li>
 <li>Staff can end a spectator's session or remove their access at any time, and spectators must follow the Community Guidelines.</li>
 </ul>
